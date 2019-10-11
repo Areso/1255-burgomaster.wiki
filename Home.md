@@ -1,1 +1,1 @@
-Welcome to the js-html-mycity wiki!
+Welcome to the 1255 Burgomaster's Wiki.
