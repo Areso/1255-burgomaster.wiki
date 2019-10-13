@@ -6,7 +6,7 @@ There is a list of available buildings to construct:
 * [Gallows](https://github.com/Areso/1255-burgomaster/wiki/Gallows)
 * [Fountain](https://github.com/Areso/1255-burgomaster/wiki/Fountain)
 * [Stash](https://github.com/Areso/1255-burgomaster/wiki/Stash)
-* Inn
+* [Inn](https://github.com/Areso/1255-burgomaster/wiki/Inn)
 * Stable
 * Archery range
 
