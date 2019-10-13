@@ -1,8 +1,8 @@
 On the building tab, you could order to construct a building.
 There is a list of available buildings to construct:
 * [Wall, Tower](https://github.com/Areso/1255-burgomaster/wiki/Wall,-Tower)
-* [Home, Houeses](https://github.com/Areso/1255-burgomaster/wiki/Home,-Houses)
-* Treasury
+* [Home, Houses](https://github.com/Areso/1255-burgomaster/wiki/Home,-Houses)
+* [Treasury](https://github.com/Areso/1255-burgomaster/wiki/Treasury)
 * Gallows
 * Fountain
 * Stash
