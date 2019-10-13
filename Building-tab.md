@@ -8,6 +8,6 @@ There is a list of available buildings to construct:
 * [Stash](https://github.com/Areso/1255-burgomaster/wiki/Stash)
 * [Inn](https://github.com/Areso/1255-burgomaster/wiki/Inn)
 * [Stable](https://github.com/Areso/1255-burgomaster/wiki/Stable)
-* Archery range
+* [Archery Range](https://github.com/Areso/1255-burgomaster/wiki/Archery-range)
 
 On the tab, you could see the next available level of the building and price to construct.
