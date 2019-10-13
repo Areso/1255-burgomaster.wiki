@@ -14,10 +14,10 @@ There is a list of constants you should be aware of:
 * 	treasuryGuardPriceHire:20,
 * 	treasuryGuardPricePayroll:25,
 * 	costPutOutFire:20,
-* 	sizeMapX:18,//18
-* 	sizeScrX:16,//16
-* 	sizeMapY:18,//18
-* 	sizeScrY:10,//10
+* 	sizeMapX:18,
+* 	sizeScrX:16,
+* 	sizeMapY:18,
+* 	sizeScrY:10,
 * 	costHero:20,
 * 	heroExpK:5,
 * 	festPrice:2,
