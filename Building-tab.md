@@ -4,7 +4,7 @@ There is a list of available buildings to construct:
 * [Home, Houses](https://github.com/Areso/1255-burgomaster/wiki/Home,-Houses)
 * [Treasury](https://github.com/Areso/1255-burgomaster/wiki/Treasury)
 * [Gallows](https://github.com/Areso/1255-burgomaster/wiki/Gallows)
-* Fountain
+* [Fountain](https://github.com/Areso/1255-burgomaster/wiki/Fountain)
 * Stash
 * Inn
 * Stable
