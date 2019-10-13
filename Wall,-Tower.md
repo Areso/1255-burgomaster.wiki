@@ -1,0 +1,1 @@
+Wall, as well as the next upgrade - the Tower, provide a bonus to defense your city.
