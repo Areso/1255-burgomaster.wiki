@@ -10,3 +10,4 @@
 * * [Inn](https://github.com/Areso/1255-burgomaster/wiki/Inn)
 * * [Stable](https://github.com/Areso/1255-burgomaster/wiki/Stable)
 * * [Archery Range](https://github.com/Areso/1255-burgomaster/wiki/Archery-range)
+* [Events](https://github.com/Areso/1255-burgomaster/wiki/Events)
