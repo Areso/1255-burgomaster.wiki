@@ -5,3 +5,5 @@ The Inn offers you:
 * to read the journal;
 * to send the hero to the adventure map (like Heroes Might of Magic, Disciples, King's Bounty series);
 * to generate new adventure map, if the current one doesn't fit you;
+
+The higher level of the Inn do you have, the higher the level of heroes you could hire there.
