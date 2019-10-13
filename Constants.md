@@ -22,6 +22,5 @@ There is a list of constants you should be aware of:
 * 	heroExpK:5,
 * 	festPrice:2,
 * 	festCooldown:30,
-* 	glSaveVersion:9,
 * 	genMapCostBasic:50,
 * 	fireStepsBasic:120,
