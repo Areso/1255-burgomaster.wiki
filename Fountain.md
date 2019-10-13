@@ -8,4 +8,4 @@ Passive bonuses are:
 * bones to the birthrate
 
 The bonus formula is:
-* Round to integer ((population*20/1000)*(1+Level of Gallows building/10))
+* Round to integer ((population x 20/1000) x (1+Level of Gallows building/10))
