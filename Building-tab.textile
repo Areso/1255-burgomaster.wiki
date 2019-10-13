@@ -9,4 +9,5 @@ There is a list of available buildings to construct:
 * Inn
 * Stable
 * Archery range
+
 On the tab, you could see the next available level of the building and price to construct.
