@@ -1,0 +1,27 @@
+There is a list of constants you should be aware of:
+* 	costWall:2,
+* 	costTower:4,
+* 	costHome:2,
+* 	costTreasury:20,
+* 	costGallows:50,
+* 	costFountain:50,
+* 	costStash:50,
+* 	costInn:20,
+* 	costStable:50,
+* 	costSmith:50,
+* 	costArchery:50,
+* 	lotteryPrize:50,
+* 	treasuryGuardPriceHire:20,
+* 	treasuryGuardPricePayroll:25,
+* 	costPutOutFire:20,
+* 	sizeMapX:18,//18
+* 	sizeScrX:16,//16
+* 	sizeMapY:18,//18
+* 	sizeScrY:10,//10
+* 	costHero:20,
+* 	heroExpK:5,
+* 	festPrice:2,
+* 	festCooldown:30,
+* 	glSaveVersion:9,
+* 	genMapCostBasic:50,
+* 	fireStepsBasic:120,
