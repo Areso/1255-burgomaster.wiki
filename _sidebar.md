@@ -11,3 +11,4 @@
 * * [Stable](https://github.com/Areso/1255-burgomaster/wiki/Stable)
 * * [Archery Range](https://github.com/Areso/1255-burgomaster/wiki/Archery-range)
 * [Random events](https://github.com/Areso/1255-burgomaster/wiki/Random-events)
+* [Activities](https://github.com/Areso/1255-burgomaster/wiki/Activities)
