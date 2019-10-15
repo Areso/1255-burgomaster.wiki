@@ -1,4 +1,4 @@
-* Execution. 
+* Execution
 * Placing a festival
 
 Execution is only available when Gallows is built.
