@@ -2,7 +2,7 @@ Warning!
 
 By constructing this building, you will block constructing [Gallows](https://github.com/Areso/1255-burgomaster/wiki/Gallows)!
 
-By constructing this building, you will unlock the active "place a festival" feature.
+By constructing this building, you will unlock the "place a festival" activity.
 
 Passive bonuses are:
 * bones to the birthrate
