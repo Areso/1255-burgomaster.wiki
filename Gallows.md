@@ -2,7 +2,7 @@ Warning!
 
 By constructing this building, you will block constructing [Fountain](https://github.com/Areso/1255-burgomaster/wiki/Fountain)!
 
-By constructing this building, you will unlock the active "execution" feature.
+By constructing this building, you will unlock the "execution" activity.
 
 Passive bonuses are:
 * more efficient tax system
