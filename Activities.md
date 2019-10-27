@@ -1,9 +1,17 @@
-* Execution
-* Placing a festival
+### Execution
 
-Execution is only available when Gallows is built.
+* Requires [gallows](https://github.com/Areso/1255-burgomaster/wiki/Gallows).
 
-Placing a festival is only available when Gallows is built.
+Kills one townsperson and adds a random amount of gold.
 
-Execution kills one townsperson. Adds the random value of gold to your treasury. 
-Placing a festival costs money. If the festival was successful, you will gain more gold, that you spent on placing the festival. You can host festivals as fast as you can, but you should be aware, that gain money depends on the date of the previous festival, so townsfolk could save some money for the new one. For default, it is **30** seconds you should wait before townsfolk fully replenish amount the gold that could be spent.
+***
+### Placing a Festival
+
+* Requires [fountain](https://github.com/Areso/1255-burgomaster/wiki/Fountain).
+
+Costs gold, but can be successful, which would reward you more gold than you sacrificed.
+
+**You should wait 1 day before you place a festival again.**
+
+You can host festivals without a cooldown, but the next reward depends on how recently the previous festival was hosted.  
+It's either that townsfolk need to save up some gold first, or they just become bored with so many festivals.
