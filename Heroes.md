@@ -16,4 +16,4 @@ The game allows you to hire heroes. Hiring a hero opening an ability to send the
 * Manapoints - define your hero's current mana points and the mana points' cap.
 * Spellpower - define power your hero's magic.
 
-For now, nothing from stats are applied to the game logic.
+For now, nothing from the stats are applied to the game logic.
