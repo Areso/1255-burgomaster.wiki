@@ -3,8 +3,8 @@ This building allows you to hire the following units:
 * turkopols (to hire them you need to build Archery Range);
 * knights (ho hire them you need to upgrade the Stable to level 2 or higher).
 
-Sergeants are basic mounted melee units.
+Sergeants are basic mounted melee units. The hiring cost is 20. The upkeep cost is 5. 
 
-Turkopols are basic mounted ranged units.
+Turkopols are basic mounted ranged units. The hiring cost is 20. The upkeep cost is 5.
 
-Knights are advanced mounted melee units.
+Knights are advanced mounted melee units. The hiring cost is 40. The upkeep cost is 10.
