@@ -1,50 +1,50 @@
-Towngate scroll  
+### Towngate scroll  
 This consumable item allows you to teleport to city from an autocampaign  
   
-Four-Leaf Clover  
+### Four-Leaf Clover  
 This item increases your hero's luck and superstition by 1  
 attr: ["luck","superstition"],  
 change: [1,1],  
   
-Medal of Valor  
+### Medal of Valor  
 This item increases your hero's morale by 1  
 attr: ["moral"],  
 change: [1],  
   
-Medal of Courage  
+### Medal of Courage  
 This item increases your hero's morale by 1  
 attr: ["moral"],  
 change: [1],  
   
-Medal of Honor  
+### Medal of Honor  
 This item increases your hero's morale by 1  
 attr: ["moral"],  
 change: [1],  
   
-Medal of Distinction  
+### Medal of Distinction  
 This item increases your hero's morale by 1  
 attr: ["moral"],  
 change: [1],  
   
-Rabbit's Foot  
+### Rabbit's Foot  
 This item increases your hero's luck and superstition by 1  
 attr: ["luck","superstition"],  
 change: [1,1],  
   
-Golden Horseshoe  
+### Golden Horseshoe  
 This item increases your hero's luck and superstition by 1  
 attr: ["luck","superstition"],  
 change: [1,1],  
   
-Gambler's Lucky Coin  
+### Gambler's Lucky Coin  
 This item increases your hero's luck and superstition by 1  
 attr: ["luck","superstition"],  
 change: [1,1],  
   
-Unlucky hourglass  
+### Unlucky hourglass  
 This item reset any luck bonuses for your hero and opponent's troops  
 attr: ["luck","superstition"],  
 change: [0,0],  
   
-Glass globe  
+### Glass globe  
 This item allows your hero to guess next battle result  
