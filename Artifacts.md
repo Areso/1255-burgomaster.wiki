@@ -4,6 +4,7 @@ Blackmarket could be found on the adventure map.
 By default, at each regeneration of the adventure map, the Blackmarket gets a refresh of available goods.  
 Each refresh provides one random artifact.  
 Blackmarket always offers towngate scrolls (their supply, basically, is infinity).  
+Blackmarket also could buy artifacts back at 50% of their price.  
 
 ### Towngate scroll  
 This consumable item allows you to teleport to city from an autocampaign  
