@@ -14,5 +14,6 @@
 * [Thematic events](https://github.com/Areso/1255-burgomaster/wiki/Thematic-events)
 * [Activities](https://github.com/Areso/1255-burgomaster/wiki/Activities)
 * [Heroes](https://github.com/Areso/1255-burgomaster/wiki/Heroes)
+** [Autocampaign](https://github.com/Areso/1255-burgomaster/wiki/Autocampaign)
 * [Artifacts](https://github.com/Areso/1255-burgomaster/wiki/Artifacts)
 * [Units](https://github.com/Areso/1255-burgomaster/wiki/Units)
