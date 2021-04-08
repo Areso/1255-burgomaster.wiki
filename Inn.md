@@ -8,7 +8,7 @@ The Inn offers you:
 
 The higher level of the Inn do you have, the higher the level of heroes you could hire there.
 
-Price to build:
-lvl 1 - 20 gold
-lvl 2 - 400 gold
+Price to build:  
+lvl 1 - 20 gold  
+lvl 2 - 400 gold  
 lvl 3 - 8000 gold
