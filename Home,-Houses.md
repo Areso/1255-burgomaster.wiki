@@ -7,7 +7,7 @@ You could do it in several ways:
 
 Please note that all three methods available after the first season is complete (after the first 30 seconds of the game).
 
-Price:
-lvl 1 - 2
-lvl 2 - 4
-lvl 3 - 8
+Price to build:
+lvl 1 - 2 gold  
+lvl 2 - 4 gold  
+lvl 3 - 8 gold  
