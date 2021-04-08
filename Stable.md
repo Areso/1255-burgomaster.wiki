@@ -8,3 +8,7 @@ Sergeants are basic mounted melee units. The hiring cost is 20. The upkeep cost 
 Turkopols are basic mounted ranged units. The hiring cost is 20. The upkeep cost is 5.
 
 Knights are advanced mounted melee units. The hiring cost is 40. The upkeep cost is 10.
+
+Price to build:  
+lvl 1 - 50 gold  
+lvl 2 - 2500 gold  
