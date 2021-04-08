@@ -9,3 +9,7 @@ Passive bonuses are:
 
 The bonus formula is:
 * Round to integer ((population x 20/1000) x (1+Level of Gallows building/10))
+
+Price to build:  
+lvl 1 - 50 gold  
+lvl 2 - 2500 gold  
