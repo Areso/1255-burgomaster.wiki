@@ -10,3 +10,8 @@ Please note that all three methods available after the first season is complete 
 Also, this building unlocking the Stash constructing.
 
 This building is required to hire the treasury guards.
+
+Price to build:  
+lvl 1 - 20 gold  
+lvl 2 - 400 gold  
+lvl 3 - 8000 gold  
