@@ -6,3 +6,8 @@ You could do it in several ways:
 * click on the image of home or homes in the city tab
 
 Please note that all three methods available after the first season is complete (after the first 30 seconds of the game).
+
+Price:
+lvl 1 - 2
+lvl 2 - 4
+lvl 3 - 8
