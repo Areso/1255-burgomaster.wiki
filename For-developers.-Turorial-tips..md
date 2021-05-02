@@ -1,4 +1,5 @@
 tips:  
+tutorial0_w0 (message), triggered by loading the game in first time;  
 tutorial1-pop0 (unlock homes), triggered by pop hit the cap the first time;  
 defense (unlock building), triggered by 3 clocks;  
 treasury (unlock building), triggered by 50 gold;  
