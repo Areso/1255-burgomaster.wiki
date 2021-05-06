@@ -1,0 +1,1 @@
+Amber is an item obtained through events it is not currently implemented.
