@@ -8,5 +8,5 @@ tutorial_stash (unlock stash building), triggered by first stealing;
 tutorial_stable (unlock building), triggered by 50 pop;  
 tutorial_archery (unlock building), triggered by 70 pop;  
 tutorial_inn (unlock building), triggered by 100 pop;  
-tutorial_catastrophe triggered by inn built.
+tutorial_catastrophe triggered by inn built.  
 **tutorial_social (unlock gallows & fountain), triggered bt 140 pop;  **
