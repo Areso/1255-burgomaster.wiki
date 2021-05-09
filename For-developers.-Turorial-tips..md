@@ -1,7 +1,7 @@
 tips:  
 tutorial0_w0 (message), triggered by loading the game in the first time;  
 tutorial1_pop0 (unlock homes), triggered by pop hit the cap the first time;  
-defense (unlock building), triggered by 3 clocks;  
+defense (unlock building), triggered by 3 ticks;  
 treasury (unlock building), triggered by 50 gold;  
 social (unlock gallows & fountain), triggered bt 140 pop;  
 treasury2 (unlock garrison tab),  triggered by treasury built;  
