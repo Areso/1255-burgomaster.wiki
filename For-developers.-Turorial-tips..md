@@ -5,8 +5,8 @@ tutorial_defense (unlock building), triggered by 3 ticks;
 tutorial_treasury (unlock treasury building), triggered by reaching 200 or more gold first time;  
 turotial_treasury_guards (unlock garrison tab),  triggered by treasury built;  
 tutorial_stash (unlock stash building), triggered by first stealing;  
-stable (unlock building), triggered by 50 pop;  
-archery (unlock building), triggered by 70 pop;  
-inn (unlock building), triggered by 100 pop;  
-catastrophe triggered by inn built.
-social (unlock gallows & fountain), triggered bt 140 pop;  
+tutorial_stable (unlock building), triggered by 50 pop;  
+tutorial_archery (unlock building), triggered by 70 pop;  
+tutorial_inn (unlock building), triggered by 100 pop;  
+tutorial_catastrophe triggered by inn built.
+tutorial_social (unlock gallows & fountain), triggered bt 140 pop;  
