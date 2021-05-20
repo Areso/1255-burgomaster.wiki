@@ -9,6 +9,10 @@ tutorial_stable (unlock building), triggered by 50 pop;
 tutorial_archery (unlock building), triggered by 70 pop;  
 tutorial_inn (unlock building), triggered by 100 pop;  
 tutorial_catastrophe triggered by inn built.    
-tutorial_social (unlock gallows & fountain), triggered bt 120 pop;  
+tutorial_social (unlock gallows & fountain), triggered by 120 pop;  
 tutorial_firebrigade, triggered by a fire, when year more than 1260 and pop more than 50;  
-tutorial_two_steps, triggered by two moves either in autocampaign, or on adventure map.
+--  
+tutorial_two_steps, triggered by two moves either in autocampaign, or on adventure map;  
+tutorial_autosave, triggered by 10 ticks;
+tutorial_hiring, after first opening the hiring tab;
+tutorial_moving, after first opening the hiring tab with hired hero;
