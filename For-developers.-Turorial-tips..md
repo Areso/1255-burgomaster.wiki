@@ -1,5 +1,5 @@
 tips:  
-.. done ..
+.. done ..  
 tutorial0_w0 (message), triggered by loading the game in the first time;  
 tutorial1_pop0 (unlock homes), triggered by pop hit the cap the first time;  
 tutorial_defense (unlock building), triggered by 3 ticks;  
