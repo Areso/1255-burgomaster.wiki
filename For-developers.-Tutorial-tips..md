@@ -14,6 +14,4 @@ tutorial_catastrophe triggered by inn built.
 tutorial_social (unlock gallows & fountain), triggered by 120 pop;  
 tutorial_firebrigade, triggered by a fire, when year more than 1260 and pop more than 50;  
 tutorial_two_steps, triggered by two moves either in autocampaign, or on adventure map;  
-.. to be done ..  
-tutorial_hiring_troops, after first opening the hiring tab;  
-tutorial_moving_troops, after first opening the hiring tab with hired hero;
+tutorial_moving_troops, after first opening the hiring tab with the hired hero;
