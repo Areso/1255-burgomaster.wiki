@@ -1,7 +1,7 @@
-The city tab shows constructions that already built.
-All of them, except for the sawmill and archery range, are clickable.
-Clicking on a building will open the correspondence tab.
-There are two buttons, 'Save game' and 'Load game.'
-'Load game' button is available only when the savegame is presented.
+The city tab shows your currently built buildings.
+All of the buildings with the two exceptions of the sawmill and archery range, are clickable.
+Clicking on a building will open the corresponding tab.
+There are two main buttons on this page, 'Save game' and 'Load game.'
+The 'Load game' button is available only when you currently have a saved game.
 Clicking on the gold image, the gold value will open the gold history tab.
 Clicking on the population image, the population value and the house image will open the population history tab.
